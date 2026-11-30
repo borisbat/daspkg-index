@@ -12,7 +12,7 @@ Package registry for [daspkg](https://github.com/GaijinEntertainment/daScript), 
 | [dasImguiImplot](#dasImguiImplot) | ImPlot bindings for daslang | `daspkg install dasImguiImplot` |
 | [dasImguiNodeEditor](#dasImguiNodeEditor) | imgui-node-editor bindings for daslang | `daspkg install dasImguiNodeEditor` |
 | [dasPostgreSQL](#dasPostgreSQL) | PostgreSQL (libpq) bindings and SQL LINQ provider for das... | `daspkg install dasPostgreSQL` |
-| [dasSDL3](#dasSDL3) | SDL3 bindings for daslang: Windows x64 core and ImGui pro... | `daspkg install dasSDL3` |
+| [dasSDL3](#dasSDL3) | SDL3 bindings for daslang: Windows/macOS core and ImGui, ... | `daspkg install dasSDL3` |
 | [dasTelegram](#dasTelegram) | Telegram Bot API bindings for daslang — zero-DOM JSON v... | `daspkg install dasTelegram` |
 | [dasVideo](#dasVideo) | Video playback for daslang (pl_mpeg / dav1d, royalty-free) | `daspkg install dasVideo` |
 | [daspkg-test-deps](#daspkg-test-deps) | Test package: module with dependencies | `daspkg install daspkg-test-deps` |
@@ -71,7 +71,7 @@ Vector playing card rendering — SVG-based triangle mesh cards for OpenGL
 - **Author:** borisbat
 - **License:** LGPL-2.1
 - **Tags:** graphics, games, cards
-- **Updated:** 2026-06-11
+- **Updated:** 2026-11-23
 - **Install:** `daspkg install das-cards`
 - **URL:** [github.com/borisbat/dasCards](https://github.com/borisbat/dasCards)
 
@@ -85,7 +85,7 @@ Typed bindings for the Anthropic Claude Messages API
 - **License:** BSD-3-Clause
 - **Tags:** ai, api, http
 - **Min SDK:** 0.4
-- **Updated:** 2026-04-20
+- **Updated:** 2026-08-18
 - **Install:** `daspkg install das-claude`
 - **URL:** [github.com/borisbat/dasAnthropic](https://github.com/borisbat/dasAnthropic)
 
@@ -98,7 +98,7 @@ DuckDB bindings and SQL LINQ provider for daslang
 - **Author:** borisbat
 - **License:** MIT
 - **Tags:** sql, database, duckdb
-- **Updated:** 2026-07-04
+- **Updated:** 2026-11-23
 - **Native:** yes (requires C/C++ toolchain)
 - **Install:** `daspkg install dasDuckDB`
 - **URL:** [github.com/borisbat/dasDuckDB](https://github.com/borisbat/dasDuckDB)
@@ -112,7 +112,7 @@ ImPlot bindings for daslang
 - **Author:** borisbat
 - **License:** MIT
 - **Tags:** gui, imgui, plot
-- **Updated:** 2026-07-02
+- **Updated:** 2026-11-23
 - **Native:** yes (requires C/C++ toolchain)
 - **Dependencies:** dasImgui
 - **Install:** `daspkg install dasImguiImplot`
@@ -127,7 +127,7 @@ imgui-node-editor bindings for daslang
 - **Author:** borisbat
 - **License:** MIT
 - **Tags:** gui, imgui
-- **Updated:** 2026-07-02
+- **Updated:** 2026-11-23
 - **Native:** yes (requires C/C++ toolchain)
 - **Dependencies:** dasImgui
 - **Install:** `daspkg install dasImguiNodeEditor`
@@ -142,7 +142,7 @@ PostgreSQL (libpq) bindings and SQL LINQ provider for daslang
 - **Author:** borisbat
 - **License:** MIT
 - **Tags:** sql, database, postgresql
-- **Updated:** 2026-07-05
+- **Updated:** 2026-11-23
 - **Native:** yes (requires C/C++ toolchain)
 - **Install:** `daspkg install dasPostgreSQL`
 - **URL:** [github.com/borisbat/dasPostgreSQL](https://github.com/borisbat/dasPostgreSQL)
@@ -151,13 +151,15 @@ PostgreSQL (libpq) bindings and SQL LINQ provider for daslang
 
 ### dasSDL3
 
-SDL3 bindings for daslang: Windows x64 core and ImGui profiles
+SDL3 bindings for daslang: Windows/macOS core and ImGui, Linux x86_64 core
 
 - **Author:** spiiin
 - **License:** MIT
 - **Tags:** sdl3, graphics, imgui
 - **Min SDK:** 0.6.4
+- **Updated:** 2026-11-25
 - **Native:** yes (requires C/C++ toolchain)
+- **Platforms:** windows, darwin, linux
 - **Install:** `daspkg install dasSDL3`
 - **URL:** [github.com/spiiin/dasSDL3](https://github.com/spiiin/dasSDL3)
 
@@ -170,7 +172,7 @@ Telegram Bot API bindings for daslang — zero-DOM JSON via sscan_json/sprint_js
 - **Author:** borisbat
 - **License:** BSD-3-Clause
 - **Tags:** telegram, bot, api
-- **Updated:** 2026-04-20
+- **Updated:** 2026-08-18
 - **Install:** `daspkg install dasTelegram`
 - **URL:** [github.com/borisbat/dasTelegram](https://github.com/borisbat/dasTelegram)
 
@@ -183,7 +185,7 @@ Video playback for daslang (pl_mpeg / dav1d, royalty-free)
 - **Author:** borisbat
 - **License:** MIT
 - **Tags:** video, media, decode
-- **Updated:** 2026-06-21
+- **Updated:** 2026-11-15
 - **Native:** yes (requires C/C++ toolchain)
 - **Install:** `daspkg install dasVideo`
 - **URL:** [github.com/borisbat/dasVideo](https://github.com/borisbat/dasVideo)
@@ -232,7 +234,7 @@ Test package: module with version tags
 Minmax heap implementation, see github for details on usage
 
 - **Author:** vi
-- **Updated:** 2026-07-05
+- **Updated:** 2026-08-24
 - **Install:** `daspkg install minmaxheap`
 - **URL:** [github.com/JohnathanKG/minmaxheap](https://github.com/JohnathanKG/minmaxheap)
 
